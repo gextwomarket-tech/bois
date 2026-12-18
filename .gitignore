@@ -1,0 +1,21 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Archives et sauvegardes
+*.zip
+
+# Données d'exécution
+storage/logs/*
+storage/framework/sessions/*
+storage/framework/cache/data/*
+storage/framework/testing/*
+storage/framework/views/*.php
+!storage/**/.gitignore
+bootstrap/cache/*.php
+database/database.sqlite
+
+# Divers
+.claude/
+node_modules/

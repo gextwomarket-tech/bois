@@ -1,0 +1,12 @@
+# Redirige tout vers /public (hebergement mutualise Hostinger)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [L]
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Protege les fichiers sensibles
+<FilesMatch "^\.(env|git)">
+    Require all denied
+</FilesMatch>
