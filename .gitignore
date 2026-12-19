@@ -9,9 +9,7 @@
 # Données d'exécution
 storage/logs/*
 storage/framework/sessions/*
-storage/framework/cache/data/*
 storage/framework/testing/*
-storage/framework/views/*.php
 !storage/**/.gitignore
 bootstrap/cache/*.php
 
