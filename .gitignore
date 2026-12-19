@@ -14,7 +14,7 @@ storage/framework/testing/*
 storage/framework/views/*.php
 !storage/**/.gitignore
 bootstrap/cache/*.php
-database/database.sqlite
+
 
 # Divers
 .claude/
